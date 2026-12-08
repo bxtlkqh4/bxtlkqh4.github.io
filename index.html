@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网站17禁入 · 内容分级与访问规范说明</title>
+<meta name="description" content="网站17禁入是面向成人内容分级的规范化指引，为品牌网站提供清晰的年龄门槛、访问审核与内容自律方案，帮助站点合规运营。">
+<meta name="keywords" content="网站17禁入,内容分级,年龄验证,访问审核,成人内容规范,网络内容自律">
+<link rel="canonical" href="https://www.agegate-17.example.com/">
+<meta property="og:title" content="网站17禁入 · 内容分级与访问规范说明">
+<meta property="og:description" content="网站17禁入为品牌官网提供年龄门槛、访问审核与内容自律方案，清晰说明访问规则。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2b3a8f;
+  --brand-2:#5b6ee1;
+  --accent:#e0873f;
+  --ink:#1c2138;
+  --ink-soft:#4a5170;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(43,58,143,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.01em;}
+h2{font-size:clamp(1.25rem,2.6vw,1.75rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1140px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999;}
+.skip:focus{left:8px;top:8px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;flex-wrap:wrap;
+}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.08rem;color:var(--brand);}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.93rem;color:var(--ink-soft);
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eef0fb;color:var(--brand);text-decoration:none;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:.95rem;cursor:pointer;color:var(--brand);
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+
+/* Buttons */
+.btn{
+  display:inline-block;padding:.62rem 1.25rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{background:#eef0fb;text-decoration:none;}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(120% 100% at 85% 0%,rgba(91,110,225,.20),transparent 55%),
+    linear-gradient(160deg,#ffffff 0%,#eef1fd 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.12em;font-weight:700;
+  color:var(--brand);background:#e5e9fd;padding:.28em .85em;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:52ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem;}
+.hero-art{
+  background:#fff;border:1px solid var(--line);border-radius:calc(var(--radius) + 6px);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.hero-art .gate{
+  border-radius:var(--radius);padding:1.4rem;color:#fff;
+  background:linear-gradient(150deg,var(--brand),#7c8bf0);
+}
+.hero-art .gate strong{display:block;font-size:2rem;line-height:1.1;}
+.hero-art .gate span{font-size:.85rem;opacity:.9;}
+.hero-art ul{list-style:none;margin:1rem 0 0;padding:0;font-size:.9rem;color:var(--ink-soft);}
+.hero-art li{display:flex;gap:.5rem;margin-bottom:.45rem;}
+.hero-art li::before{content:"✓";color:var(--ok);font-weight:700;}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.section-head{max-width:64ch;margin-bottom:1.8rem;}
+.section-head .kicker{font-size:.8rem;letter-spacing:.14em;color:var(--accent);font-weight:700;text-transform:uppercase;}
+.section-head p{color:var(--ink-soft);margin-top:.6rem;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7cef0;}
+.card h3{color:var(--brand);margin-bottom:.4rem;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0;}
+.card .tag{
+  display:inline-block;font-size:.75rem;background:#eef0fb;color:var(--brand);
+  border-radius:999px;padding:.1em .7em;margin-bottom:.7rem;
+}
+.num{
+  font-size:1.6rem;font-weight:800;color:var(--brand-2);line-height:1;margin-bottom:.6rem;
+}
+
+/* Filter tabs */
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem .95rem;font-size:.9rem;cursor:pointer;
+}
+.tab:hover{border-color:var(--brand-2);color:var(--brand);}
+.tab[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-search{
+  width:100%;max-width:420px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;margin-bottom:1.2rem;background:#fff;color:var(--ink);
+}
+.filter-search:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2);}
+.empty-tip{color:var(--ink-soft);font-size:.95rem;display:none;}
+.empty-tip.show{display:block;}
+
+/* Interaction bar */
+.interact{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1rem;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.9rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .16s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.active{background:#eef0fb;border-color:var(--brand-2);color:var(--brand);font-weight:600;}
+.icon-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1;}
+.faq-q[aria-expanded="true"]::after{content:"−";}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.95rem;display:none;}
+.faq-a.open{display:block;}
+
+/* Footer */
+.site-footer{background:#1c2138;color:#c9cfe6;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#c9cfe6;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.92rem;}
+.site-footer li{margin-bottom:.45rem;}
+.copyright{border-top:1px solid #2e3552;margin-top:2rem;padding-top:1.1rem;font-size:.85rem;color:#8f97b5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* To top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;border:1px solid var(--line);background:#fff;
+  color:var(--brand);border-radius:50%;width:44px;height:44px;font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);display:none;z-index:150;
+}
+.to-top.show{display:block;}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,25,45,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:300;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.25);
+}
+.modal h3{color:var(--brand);margin-bottom:.6rem;}
+.modal p{color:var(--ink-soft);font-size:.95rem;}
+.modal .close{float:right;border:0;background:none;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);line-height:1;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{display:none;width:100%;order:3;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding-top:.5rem;border-top:1px solid var(--line);}
+  .main-nav a{padding:.6rem .4rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="网站17禁入 首页">
+      <span class="mark">17</span>
+      <span>网站17禁入</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">分级释义</a></li>
+        <li><a href="#rules">访问规范</a></li>
+        <li><a href="#verify">验证机制</a></li>
+        <li><a href="#cases">场景解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">CONTENT GATE · 内容分级</span>
+        <h1 id="hero-title">网站17禁入</h1>
+        <p class="lead">网站17禁入是一套面向成人内容的访问分级机制，用清晰的年龄门槛、审核流程与自律准则，让品牌官网在开放与安全之间取得平衡。我们提供可直接部署的门槛页、验证流程与合规文案框架，帮助运营团队把“禁入”从一句警示，变成可执行、可追溯的规范。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rules">查看访问规范</a>
+          <a class="btn btn-ghost" href="#verify">了解验证流程</a>
+        </div>
+        <div class="interact" style="margin-top:1.4rem;">
+          <button class="icon-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+          <button class="icon-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="icon-btn" id="copyBtn">🔗 复制链接</button>
+        </div>
+      </div>
+      <aside class="hero-art" aria-label="门槛页示意">
+        <div class="gate">
+          <strong>17+</strong>
+          <span>进入前请确认已满十七周岁</span>
+        </div>
+        <ul>
+          <li>年龄自陈述与二次确认</li>
+          <li>访问日志留存与审核</li>
+          <li>未成年人保护提示</li>
+          <li>内容标签与分级说明</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">概念释义</span>
+        <h2 id="about-title">什么是“17禁入”分级</h2>
+        <p>“17禁入”并不等同于简单的弹窗，它是一套围绕受众年龄、内容强度与访问场景建立的分级语言。理解它的构成，是品牌网站做好内容自律的第一步。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">年龄维度</span>
+          <h3>以十七周岁为门槛</h3>
+          <p>核心判断标准是访问者是否已满十七周岁。站点在入口处设置明确的年龄自陈述，并在进入后保留二次确认路径，避免误触与误入。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容维度</span>
+          <h3>内容强度分级标签</h3>
+          <p>对图文、视频、讨论区分别标注内容强度，用统一标签体系替代模糊描述，让“17禁入”有具体指向，而非笼统警示。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景维度</span>
+          <h3>区分公开页与限入页</h3>
+          <p>公开介绍页保持可检索，限入内容放在门槛之后。搜索引擎可读的部分与需验证的部分清晰分离，兼顾可发现性与合规性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rules -->
+  <section id="rules" aria-labelledby="rules-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">访问规范</span>
+        <h2 id="rules-title">落地执行的六条基础准则</h2>
+        <p>规范的价值在于可执行。以下准则围绕入口提示、验证、留痕与反馈展开，可直接作为运营团队的内部检查清单。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card"><div class="num">01</div><h3>入口提示要直白</h3><p>首屏用一句话说明内容性质与年龄要求，不使用诱导性文案。提示文字与按钮文案保持同一语气，避免“点击即同意”的模糊表达。</p></article>
+        <article class="card"><div class="num">02</div><h3>验证流程要轻量</h3><p>年龄自陈述控制在两步以内，减少跳出。验证结果仅用于访问控制，不额外收集与门槛无关的个人信息。</p></article>
+        <article class="card"><div class="num">03</div><h3>拒绝路径要畅通</h3><p>未满年龄或不愿继续的访问者，应能一键返回公开页面，并获得清晰的替代内容推荐，而不是陷入循环弹窗。</p></article>
+        <article class="card"><div class="num">04</div><h3>访问记录要合规</h3><p>仅保留实现审核目的所必需的日志字段，明确保存期限与访问权限，定期清理，避免形成无意中的数据沉淀。</p></article>
+        <article class="card"><div class="num">05</div><h3>内容标注要一致</h3><p>同一强度等级在不同栏目使用相同标签与颜色，形成可记忆的视觉语言，降低用户的判断成本。</p></article>
+        <article class="card"><div class="num">06</div><h3>反馈渠道要可见</h3><p>页面底部提供内容纠错与投诉入口，对误标、漏标内容建立响应时限，让分级体系在使用中持续校准。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Verify -->
+  <section id="verify" aria-labelledby="verify-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">验证机制</span>
+        <h2 id="verify-title">从门槛页到限入区的完整链路</h2>
+        <p>一个稳定的分级站点，通常由门槛页、验证流程、限入内容区与审核后台四段组成。点击下方标签可筛选不同环节的说明。</p>
+      </div>
+
+      <input class="filter-search" id="filterInput" type="search" placeholder="搜索环节关键词，例如：日志、提示、审核" aria-label="搜索验证环节">
+      <div class="tabs" role="group" aria-label="环节筛选">
+        <button class="tab" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tab" data-filter="入口" aria-pressed="false">入口</button>
+        <button class="tab" data-filter="验证" aria-pressed="false">验证</button>
+        <button class="tab" data-filter="内容" aria-pressed="false">内容区</button>
+        <button class="tab" data-filter="后台" aria-pressed="false">审核后台</button>
+      </div>
+
+      <div class="grid-2" id="verifyGrid">
+        <article class="card" data-cat="入口">
+          <h3>门槛页：三秒内说明白</h3>
+          <p>顶部是站点标识与一句话定位，中部是年龄声明与“已满十七周岁/未满”二选一，底部是隐私说明与退出入口。整页不使用自动播放媒体，确保首屏加载迅速。</p>
+        </article>
+        <article class="card" data-cat="验证">
+          <h3>年龄自陈述与二次确认</h3>
+          <p>首次选择后，在进入限入区前再确认一次，减少误点。验证结果以会话级标记保存，关闭浏览器后需重新确认，避免长期免检带来的风险。</p>
+        </article>
+        <article class="card" data-cat="内容">
+          <h3>限入内容区的标签管理</h3>
+          <p>每个内容条目携带强度标签、更新日期与审核状态。标签在列表页与详情页保持一致，用户可在任意位置看到自己正在浏览的分级信息。</p>
+        </article>
+        <article class="card" data-cat="后台">
+          <h3>审核后台的记录与抽查</h3>
+          <p>后台按栏目、时间与标签维度汇总数据，支持按周抽查。对高频误标条目自动标记，提醒编辑部复核，形成从数据到修订的闭环。</p>
+        </article>
+        <article class="card" data-cat="入口">
+          <h3>移动端入口的折叠处理</h3>
+          <p>小屏设备上，年龄声明保持全宽展示，导航折叠为菜单按钮，避免入口信息被隐藏。按钮高度不小于四十四像素，便于触控。</p>
+        </article>
+        <article class="card" data-cat="后台">
+          <h3>日志字段与保存期限</h3>
+          <p>仅记录访问时间、验证结果与页面编号三项，保存九十天后自动清理。访问权限限定在合规与运营岗位，操作留痕可追溯。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的环节，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <section id="cases" aria-labelledby="cases-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">场景解析</span>
+        <h2 id="cases-title">三类常见场景的分级处理</h2>
+        <p>不同站点面临的风险点并不相同。以下场景说明如何把“17禁入”落到具体页面结构之中。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>影像内容站点</h3>
+          <p>封面图需在门槛页之后加载，避免缩略图出现在公开搜索结果中。详情页提供清晰的内容强度说明与退出入口，用户可随时返回分级更低的栏目。</p>
+        </article>
+        <article class="card">
+          <h3>社区讨论版块</h3>
+          <p>讨论区采用版块级分级，而非逐帖分级。发帖前展示社区准则，对涉及成人话题的版块设置独立入口与年龄确认，减少跨版误入。</p>
+        </article>
+        <article class="card">
+          <h3>品牌官网限入专区</h3>
+          <p>品牌将成人线产品放在独立子域，主站保持公开可检索。限入专区沿用统一视觉语言，但在入口处增加明确的年龄门槛与用途说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于17禁入的高频疑问</h2>
+        <p>以下回答面向网站运营与内容审核同学，聚焦执行细节。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">年龄自陈述是否足够？</button>
+        <div class="faq-a">年龄自陈述是最轻量的一层，适用于风险较低的限入内容。对强度更高的内容，建议叠加二次确认与会话级重新验证，并在页面中持续展示分级提示。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">公开页会不会影响搜索收录？</button>
+        <div class="faq-a">公开介绍页与限入内容分离后，公开页可正常被索引，限入页通过访问控制隔离。这样既保留可发现性，也避免敏感缩略图进入搜索结果。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">日志要保存多久合适？</button>
+        <div class="faq-a">建议只记录实现审核目的所需的字段，并按内部合规要求设定明确期限，例如九十天。到期自动清理，同时限制后台访问权限。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">用户误标内容如何反馈？</button>
+        <div class="faq-a">在页面底部提供纠错入口，用户可提交条目编号与问题描述。运营侧设置响应时限，对确认误标的内容及时修订并回告处理结果。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">移动端入口需要注意什么？</button>
+        <div class="faq-a">入口声明保持全宽可见，按钮尺寸满足触控要求，导航折叠后仍能一键回到分级说明页。避免入口信息被折叠菜单遮挡。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title" style="padding-top:0;">
+    <div class="wrap">
+      <div class="card" style="background:linear-gradient(150deg,#eef1fd,#ffffff);border-color:#c7cef0;text-align:center;padding:2.2rem 1.4rem;">
+        <h2 id="cta-title" style="color:var(--brand);">把分级说明变成可执行的门槛页</h2>
+        <p style="max-width:60ch;margin:0 auto 1.2rem;color:var(--ink-soft);">从入口文案、验证流程到审核留痕，网站17禁入提供一套可复用的结构模板。先明确内容边界，再谈访问体验。</p>
+        <button class="btn btn-primary" id="modalOpen">获取规范清单</button>
+        <button class="icon-btn" id="shareBtn" style="margin-left:.6rem;">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>网站17禁入</h3>
+        <p style="font-size:.92rem;">内容分级与访问规范的说明站点，面向品牌官网与社区运营团队，提供可执行的门槛页结构与审核思路。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#about">分级释义</a></li>
+          <li><a href="#rules">访问规范</a></li>
+          <li><a href="#verify">验证机制</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关说明</h3>
+        <ul>
+          <li><a href="#verify">年龄验证流程</a></li>
+          <li><a href="#cases">场景解析</a></li>
+          <li><a href="#rules">内容标签体系</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 网站17禁入 · 内容分级说明</span>
+      <span>本页内容仅用于分级规范说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">规范清单已准备好</h3>
+    <p>清单包含入口提示文案、年龄确认步骤、日志字段建议与内容标签示例四部分，可结合站点结构直接调整使用。</p>
+    <p style="font-size:.85rem;color:#7a819c;">提示：请在实际部署前由合规与法务同学复核所在地区的具体要求。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"网站17禁入",
+  "url":"https://www.agegate-17.example.com/",
+  "description":"网站17禁入是面向成人内容分级的规范化指引，提供年龄门槛、访问审核与内容自律方案。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"网站17禁入"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true':'false');
+    likeCount.textContent = liked ? 129 : 128;
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true':'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已收藏本页' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); })
+      .catch(function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      showToast('链接已复制');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示，可发送给同事');
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false':'true');
+      var a = q.nextElementSibling;
+      a.classList.toggle('open', !expanded);
+    });
+  });
+
+  // 筛选与搜索
+  var tabs = document.querySelectorAll('.tab');
+  var cards = document.querySelectorAll('#verifyGrid .card');
+  var searchInput = document.getElementById('filterInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var okCat = currentCat === 'all' || cat === currentCat;
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+      tab.setAttribute('aria-pressed','true');
+      currentCat = tab.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 弹窗
+  var mask = document.getElementById('modalMask');
+  document.getElementById('modalOpen').addEventListener('click', function(){
+    mask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('show');
+  });
+})();
+</script>
+</body>
+</html>
